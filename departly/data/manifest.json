@@ -1,5 +1,5 @@
 {
-  "version": "cecd639b5164",
+  "version": "f6d527107a2a",
   "files": [
     {
       "name": "kmb_stops.json",
@@ -8,37 +8,37 @@
     },
     {
       "name": "kmb_routes.json",
-      "sha": "a0d2a6d1a5bf14c8c7fbe16987a680fd6430197157502d958c2ff4c130fbe1f4",
+      "sha": "ff5c03c6a77f511ecfcb884f8cdd576be336852bacb58df7ac9214cd1c1579fb",
       "url": "https://mwsupplylimited.github.io/departly/data/kmb_routes.json"
     },
     {
       "name": "ctb_stops.json",
-      "sha": "b7140022f11516937d742d7c72c5cf22df4e5b62144f98eb70299a772d66977d",
+      "sha": "1827fc5e4047aa1636057bdd8c7ceece5be17f3cad5cb735ef02c4be9d3eccf4",
       "url": "https://mwsupplylimited.github.io/departly/data/ctb_stops.json"
     },
     {
       "name": "ctb_routes.json",
-      "sha": "3db263052220a887d4fa18a9d6ed788bdeb174ac0fef99e5f252ce4330e89081",
+      "sha": "5bb981e01a0f098e08fbe80142b037c65901c367bee73dbaed9d48e9e0709a90",
       "url": "https://mwsupplylimited.github.io/departly/data/ctb_routes.json"
     },
     {
       "name": "gmb_stops.json",
-      "sha": "b9ae8cabf8f2f4c947a730b3b41aeb5f417789ca81d6469883a912b527115ac9",
+      "sha": "f0aca98d513bfaed1f47e97bd9f4367b58a5a549f26941abefb9c5763b088b6f",
       "url": "https://mwsupplylimited.github.io/departly/data/gmb_stops.json"
     },
     {
       "name": "gmb_routes.json",
-      "sha": "6de25ebf7b805d8924191ad66ac9c371986e1babe8fa449314bd6d49d6d06742",
+      "sha": "dc8f34bb3736554b2771560128f3263518fdf72aeec279ed650f09cb3b8ddbfc",
       "url": "https://mwsupplylimited.github.io/departly/data/gmb_routes.json"
     },
     {
       "name": "nlb_stops.json",
-      "sha": "e8c7435355f945af28c1ee81ea416c9acf426890828dfcabb5f46df6a53c4358",
+      "sha": "2d9fc99a2b3449ce97570ab9874c3efe7fed1861f1425a599a7b1b8f259e75d0",
       "url": "https://mwsupplylimited.github.io/departly/data/nlb_stops.json"
     },
     {
       "name": "nlb_routes.json",
-      "sha": "d438e6a86feed1a66c9b8bc29f85aebea2e5ead1e443e7dbca7fd5a3bbcd1874",
+      "sha": "86812f0793ec18d14b2f85f36f7c806e8009e1a0279fccf51a3af69bb4876eef",
       "url": "https://mwsupplylimited.github.io/departly/data/nlb_routes.json"
     },
     {
@@ -73,32 +73,32 @@
     },
     {
       "name": "bus_schedule.json",
-      "sha": "5e7c80c82fcc159564aec491dcb1ec156e9b761c479bc7f53c013a88d3852a22",
+      "sha": "11c663620d6a6c4a852d68a8bdc7928e850bd0a1b2e4508bf0d80f7d2b6dc9e6",
       "url": "https://mwsupplylimited.github.io/departly/data/bus_schedule.json"
     },
     {
       "name": "departures.json",
-      "sha": "6f6b2a79c546878ca783ad38abd5820e5c68391ee3496d3a65af30bc384d3e2f",
+      "sha": "18dcc74290931077aa55b3da75499e52edafdc02e9a2529fac07d792da57dd86",
       "url": "https://mwsupplylimited.github.io/departly/data/departures.json"
     },
     {
       "name": "stop_offsets.json",
-      "sha": "8e4123994a47b6310137afe2203ce3dd50917dba72677df646a2799b7bb0cabb",
+      "sha": "a131e11569515ab02af222c1b1a3af3ecf502c13c9e1e6a9521f2ed8cd51b097",
       "url": "https://mwsupplylimited.github.io/departly/data/stop_offsets.json"
     },
     {
       "name": "service_calendar.json",
-      "sha": "6b9fc102a668dc8678baa93e2801ca5ed4f5d1c9679e45ddc5a53fc554c31a4d",
+      "sha": "3c65887fb058e027eca0554aeac0cfc64647a0a7bb63b2bc5a34faceac9bfed0",
       "url": "https://mwsupplylimited.github.io/departly/data/service_calendar.json"
     },
     {
       "name": "fares_od.json",
-      "sha": "71d1117bad644ae61b10d633a95f10330cd7fd8cb03d53e7d74864f92b8e30ca",
+      "sha": "f2ccc11b4faaae77bcda7e2f54210fa2e0f40e45959598a23120e475a84406bc",
       "url": "https://mwsupplylimited.github.io/departly/data/fares_od.json"
     },
     {
       "name": "mtr_stations.json",
-      "sha": "e12b743045e39331f83e32642b609901a97f3650bde4f8563cc66779ccfe2fab",
+      "sha": "379b8e08e1e7deabeac91db753544eace9ef67a07f9117f233a18510f5c0c32e",
       "url": "https://mwsupplylimited.github.io/departly/data/mtr_stations.json"
     },
     {
