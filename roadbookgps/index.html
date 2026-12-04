@@ -107,20 +107,20 @@
         <a class="back" href="../">&larr; MW Supply Limited</a>
 
         <h1>RoadBook</h1>
-        <p class="subtitle">A simple, private GPS trip &amp; mileage logger. <span class="pill">Version 1.2</span></p>
+        <p class="subtitle">A simple, private GPS trip &amp; mileage logger.</p>
 
         <section class="journey-intro" aria-labelledby="journey-title">
             <h2 id="journey-title">Keep the drives worth remembering.</h2>
-            <p>Record the route. Name the journey. Find your favorites again. Start free with manual recording; choose Pro for automatic recording, iCloud sync and more.</p>
+            <p>Save your route, name a journey and find it again in Trips. Manual recording is free.</p>
             <a class="journey-button" href="journey/">Explore RoadBook</a>
             <a class="journey-more" href="https://apps.apple.com/app/id6774244290">Get RoadBook for iPhone</a>
         </section>
 
-        <p><a href="business/">Preview Business mileage tools in development</a> &mdash; see the planned vehicle plans, trip review and report workflow. These features are not yet available.</p>
+        <p>Looking for a previous business or mileage feature? <a href="business/">Check availability and support for your version</a>.</p>
 
         <h2>About</h2>
-        <p>RoadBook is a personal trip logger for your drives. It records the route, distance, duration, speed and elevation of every drive, can start and stop itself automatically when you set off and arrive, and keeps a bird's-eye view of everywhere you've ever driven. Your private GPS drive files stay on your device or in your own iCloud account unless you choose to share them. Versions with shared licensing send only the purchase and licensing metadata described below.</p>
-        <p>RoadBook is free with ads. Manual recording includes three photos per drive and one road-trip collection; the collection&rsquo;s combined map requires Pro. Pro includes unlimited photos and road-trip collections. Choose Map or Satellite from map controls or Settings; your preference is remembered across map screens. The optional <strong>RoadBook Pro</strong> subscription removes all ads and unlocks automatic recording, the interactive speed, altitude and g-force charts, GPX/JSON export, the Route map, live Driving Mode overlays, and iCloud sync across your devices.</p>
+        <p>RoadBook is a personal trip logger for your drives. It records the route, distance, duration, speed and elevation of the drives you record, can start and stop itself automatically when you set off and arrive, and keeps a bird's-eye view of everywhere you've ever driven. Your private GPS drive files stay on your device or in your own iCloud account unless you choose to share them. Versions with shared licensing send only the purchase and licensing metadata described below.</p>
+        <p>Free manual recording includes three photos per drive and one road-trip collection. With RoadBook Pro, browse your driving history on one route map, explore speed, altitude and g-force charts, export GPX or JSON, add unlimited photos and sync your library through iCloud. Parking and traffic-camera layers depend on regional coverage. Map or Satellite is available in map controls and Settings.</p>
 
         <h2>Driving Mode</h2>
         <p>Tap the <strong>Driving tab</strong> to open <strong>Driving Mode</strong> &mdash; a big, navigation-style map built for the road ahead, with your live speed front and centre. Where local open data allows, it shows nearby <strong>speed cameras</strong> and <strong>red-light cameras</strong> and gives you a chime as you approach one. These camera alerts are <strong>free</strong>.</p>
@@ -133,17 +133,31 @@
             <li><strong>Tap Start Recording on the Record tab</strong> to begin. The big number is your live speed; the grid below tracks distance, duration, altitude, max and average speed, and elevation gain.</li>
             <li><strong>Leave the app or lock the phone &mdash; recording keeps going.</strong> RoadBook records in the background.</li>
             <li><strong>Auto&#8209;start</strong> has three choices in Settings: <strong>Off</strong> (record manually), <strong>Only While Open</strong> (starts on its own while the app is open), or <strong>In the Background</strong> (can start after you leave RoadBook for the Home Screen or lock the phone). If you swipe RoadBook away in the app switcher, reopen it before driving. For background mode, pick <strong>Battery Saver</strong> (waits for iOS movement events, with brief GPS checks to confirm movement) or <strong>Full Accuracy</strong> (uses continuous GPS, with higher battery use). Auto&#8209;stop saves the trip once you've been parked a while.</li>
-            <li><strong>Trips tab</strong> lists every saved drive. Tap one for the route map, full stats, and interactive <strong>Speed&#8209;over&#8209;time and Altitude&#8209;over&#8209;time charts</strong> (drag sideways to replay your drive). Export any trip as <strong>GPX or JSON</strong>, and expand the map to full screen.</li>
+            <li><strong>Trips</strong> lists your saved drives. Tap an accessible drive to open its route and statistics. Pro adds interactive speed and altitude charts and GPX or JSON export.</li>
             <li><strong>Trips &rarr; Route map</strong> overlays your recorded drives on one world map (Pro). <strong>Move and zoom with two fingers</strong>; with one finger, <strong>tap or drag a route</strong> to see which trips passed through that spot. It also lists the countries and cities you've driven through, and the map expands to full screen.</li>
         </ul>
 
         <h2>iCloud Sync &amp; Backup</h2>
         <p>With <strong>RoadBook Pro</strong>, if you are signed in to iCloud and have iCloud Drive enabled, your trips are stored in your own iCloud Documents container (<code>iCloud.com.edfd.DrivingRecorder</code>) and follow you across your devices automatically. There is no separate account or password &mdash; iOS uses your Apple ID. The <strong>Settings &rarr; iCloud Sync</strong> section shows the current state: <em>Syncing&hellip;</em> while trips are downloading, and a green <em>Synced with iCloud</em> once they're all backed up; there's a one&#8209;tap reload too. The first time you open RoadBook on a new device (or after reinstalling), it shows <em>Syncing&hellip;</em> while your drives download from iCloud. Timing depends on your connection, iCloud availability and the size of your library. If iCloud is not available, trips are kept on the device.</p>
 
-        <h2>FAQ</h2>
+        <h2 id="trips-and-pro">Finding your drive and managing Pro</h2>
+        <p>On RoadBook 1.3.1, open <strong>Settings → Membership</strong> to find your plan or restore a purchase. The steps below preview version 1.3.2. Check <a href="https://apps.apple.com/app/id6774244290">App Store version history</a> to see which version is available in your storefront.</p>
+        <h3>Where is the drive I just finished?</h3>
+        <p>Tap <strong>Trips</strong>. The newest drive is at the top. A saving indicator means the local write is still in progress. When the drive has saved, tap its row to see its route, distance and time. If saving needs another attempt, use the retry action shown in the app. Older iCloud files can continue loading while you view a locally saved drive.</p>
+        <h3>What does a locked automatic drive mean?</h3>
+        <p>Auto-start can capture trips on the free plan. These automatic recordings stay on the device that recorded them. RoadBook Pro opens them, including recordings from before you subscribed. While earlier drives are opening, Trips shows progress. Select a drive to move it to the front of the queue. Free manual drives can be opened directly. A locked automatic drive awaiting access stays on this device until it is opened with Pro or deleted. Keep the app installed to preserve its local files.</p>
+        <h3>How do I subscribe or get my access back?</h3>
+        <p>Open <strong>Pro</strong> from Record or Trips, tap a locked drive, or open Settings and choose <strong>RoadBook Pro</strong>. Select Monthly or Yearly and check the price and renewal period on Apple’s confirmation sheet. For an existing subscription, use <strong>Settings › Membership › Restore purchases</strong> with the Apple Account that bought it. Open the previously locked drive again once RoadBook confirms access. Switch plans or cancel renewal in Apple Account subscription settings.</p>
+        <h3>What do the speed chart lines mean?</h3>
+        <p>On RoadBook 1.3.2 charts with uncertainty indicators, solid blue shows recorded GPS speeds. A blue dashed line shows a speed estimated from nearby positions. Orange dots and diamonds flag GPS readings with high uncertainty. Touch the orange point to see its speed and &plusmn; range. A brief stop can appear as zero when the drive data supports it. A gap means there was too little evidence to show a speed.</p>
+
+        <h3>How do I stay on Free?</h3>
+        <p>Select <strong>Continue Free</strong> on a launch offer. A manual drive saves when you finish it. Passive screens can show ads on eligible App Store installations. Pro removes ads.</p>
+
+        <h2>More questions</h2>
 
         <h3>I reinstalled the app (or got a new device) &mdash; where are my trips?</h3>
-        <p>If you're a <strong>RoadBook Pro</strong> member signed in to the same iCloud account, your trips download back automatically &mdash; open the app and let the download finish while it shows <em>Syncing&hellip;</em> (you can also tap the reload control in the Trips tab or Settings). On the <strong>free</strong> plan trips are stored only on the device, so deleting the app removes them &mdash; upgrade to Pro to back them up to your own iCloud.</p>
+        <p>If you're a <strong>RoadBook Pro</strong> member signed in to the same iCloud account, your trips download back automatically &mdash; open the app and let the download finish while it shows <em>Syncing&hellip;</em> (you can also tap the reload control in the Trips tab or Settings). Free-plan drives and automatic recordings awaiting access are stored on the recording device. Deleting the app removes these local files. With Pro, verify that the drives have actually synced to your iCloud before removing the app or switching devices.</p>
 
         <h3>Why is altitude / elevation gain showing 0?</h3>
         <p>Altitude comes from a combination of GPS and the device's built-in barometer. The iOS Simulator has no barometer and reports only latitude and longitude, so altitude reads 0 there. On a real device outdoors, altitude populates within a few seconds of the first GPS fix.</p>
@@ -167,13 +181,17 @@
         <p>While recording, the app uses GPS continuously, which is energy-intensive. When RoadBook is in the background and not recording, <strong>Battery Saver</strong> waits for Apple's low-power significant-location-change events and may make brief GPS checks to confirm movement. <strong>Full Accuracy</strong> keeps GPS active to improve start detection, with higher battery use. Neither mode guarantees an immediate start: location quality, movement and iOS background execution can delay recording. With auto&#8209;start Off or Only While Open, RoadBook does not monitor for a new drive in the background; a recording already in progress can continue.</p>
 
         <h3>What does RoadBook Pro include, and how much is it?</h3>
-        <p>RoadBook Pro is an auto-renewable subscription &mdash; <strong>$2.99 / month</strong> or <strong>$24.99 / year</strong> (prices may vary by region). It removes all ads and unlocks automatic recording, the speed, altitude and g-force charts, GPX/JSON export, the Route map, live Driving Mode overlays (parking availability and traffic cameras), and iCloud sync. You can subscribe from <strong>Settings &rarr; Upgrade to RoadBook Pro</strong>. Payment is charged to your Apple Account at confirmation; the subscription renews automatically unless cancelled at least 24 hours before the period ends. Manage or cancel anytime in iOS Settings &rarr; [your name] &rarr; Subscriptions, or restore a previous purchase from the Membership page.</p>
+        <p>RoadBook Pro includes access to automatic drives in 1.3.2, charts, GPX and JSON exports, the Route map, iCloud sync, unlimited photos and supported regional map layers. New US subscriptions cost $2.99 per month or $24.99 per year. Apple shows the price for your storefront before you confirm. Eligible customers can try either plan free for three days. After the trial the plan renews at its displayed price each month or year unless canceled. Cancel a trial at least 24 hours before it ends to avoid its renewal charge. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>.</p>
 
         <h3>Why am I seeing ads, and what is the tracking prompt?</h3>
-        <p>On the free plan RoadBook shows ads delivered through <strong>Unity LevelPlay</strong> mediation, which runs an auction across Unity Ads, AppLovin, Meta Audience Network, Mintegral and Vungle &mdash; a banner on some screens and a short video when you save a drive (your drive always saves, whether or not an ad is available). At some point after you have answered the location and notification prompts, iOS asks whether RoadBook may track you: choosing <em>Allow</em> permits personalized ads, while <em>Ask App Not to Track</em> still shows ads but non-personalized ones. Subscribe to RoadBook Pro to remove ads entirely. See the <a href="privacy.html">Privacy Policy</a> for the details.</p>
+        <p>The free plan uses Unity LevelPlay to display ads on eligible App Store installations. In 1.3.2, saving a manual drive is independent of advertising. Older releases may display a video during a free manual save. The optional Apple tracking prompt controls whether personalized advertising is available. Declining keeps recording and Pro purchases available. <a href="privacy.html">Read about advertising and privacy</a>.</p>
 
         <h3>I found a bug or have a feature request.</h3>
         <p>Please email <a href="mailto:mwsupplylimited@gmail.com?subject=RoadBook%20feedback">mwsupplylimited@gmail.com</a> with your iOS version, device, and steps to reproduce. We read every message.</p>
+
+        <h2 id="help-feedback">Help &amp; feedback</h2>
+        <p>On 1.3.1, <a href="mailto:mwsupplylimited@gmail.com?subject=RoadBook%20support">email RoadBook support</a>. For the 1.3.2 support inbox, scroll to the bottom of <strong>Settings</strong>, open <strong>Contact support</strong> and describe what happened. You can preview optional diagnostics before sending. Open <strong>My requests</strong> to read replies, follow up or request deletion of your support records. <a href="privacy.html#support-inbox">See what the support inbox stores</a>.</p>
+        <p>The separate test workspace accepts fictional cases. If your app asks for a tester invitation and you need help with your own drive or purchase, use the support email below.</p>
 
         <h2>Contact</h2>
         <p>For support: <a href="mailto:mwsupplylimited@gmail.com?subject=RoadBook%20support">mwsupplylimited@gmail.com</a></p>

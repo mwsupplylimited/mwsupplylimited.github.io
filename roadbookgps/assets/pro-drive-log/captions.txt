@@ -1,0 +1,12 @@
+RoadBook for iPhone
+GPS drive log and route journal
+
+RoadBook records routes, distance and time. Name a drive, add photos and find it again in Trips. Manual recording is free. Automatic drives in version 1.3.2 stay on the recording device until opened with Pro. Pro can open automatic recordings made before subscribing and includes charts, GPX and JSON exports, iCloud sync and an ad-free experience.
+
+route.png — See the drive you just saved. Route and statistics for a synthetic manual drive.
+trips.png — Find your latest drive in Trips. A month in Trips with a saved manual drive and an opened automatic recording.
+chart.png — Open automatic drives with Pro. Speed and altitude charts for a synthetic automatic drive.
+
+App Store: https://apps.apple.com/app/id6774244290
+Support: https://mwsupplylimited.github.io/roadbookgps/
+Privacy: https://mwsupplylimited.github.io/roadbookgps/privacy.html
