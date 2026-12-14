@@ -7,8 +7,8 @@
   },
   "beta": {
     "version": "1.0",
-    "build": 63,
-    "url": "https://mwsupplylimited.github.io/helmward/Overhand-Host.dmg",
-    "notes": "Quality: every session starts at Data Saver; the auth IDR waits up to 700 ms for .setQuality so the first keyframe is already at the viewer's size. Long-edge caps DS 1280 / Smooth+Balanced 1920 / Sharp 2880 / High 3840. Per-mode send gate (DS ~180 KB vs fixed 512 KB) + congestion controller (drop-IDR spacing 0.5->2 s, bitrate x0.7 steps, floor 40%, +5%/s recovery, never above the mode cap). VT property failures logged per key; DataRateLimits falls back to a 1 s window. Drop-IDR retry until the send gate has its keyframe.\n\nIdle: encoding stops while the viewer is paused; internet-only deadlines: paused 60 min (4 h with audio), legacy viewers without the capability byte 4 h with no input. Same-network sessions exempt. Host window polls the Pro badge at most every 5 min; data meter polls only during a live session."
+    "build": 64,
+    "url": "https://mwsupplylimited.github.io/helmward/Overhand-Host-beta.dmg",
+    "notes": "Overhand Host 1.0 (64), beta.\n\nMaximum quality: a Mac signed in to an Overhand Pro account can now stream at the highest bitrate at its full display resolution. The viewer's quality menu shows it when this Mac confirms Pro.\n\nMore reliable connections: clearer reasons when a connection fails, and fewer dropped registrations after a network change.\n\nAll Mac shortcuts from iPhone, iPad and another Mac, including the app switcher and media keys.\n\nThe data meter's extra-data line now reads \"Extra data you've added.\""
   }
 }
