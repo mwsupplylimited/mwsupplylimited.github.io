@@ -48,7 +48,7 @@
     return data;
   }
   const gb = (b) => (Number(b) / 1e9).toFixed(3);   // 3 decimals so small usage (0.003 GB) is visible
-  const wholeGB = (b) => Math.round(Number(b) / 1e9);   // round numbers for prose ("50 GB this month")
+  const wholeGB = (b) => Math.round(Number(b) / 1e9);   // round numbers for prose ("16 GB this month")
 
   // The plan allowance refills at 00:00 UTC on the 1st of next month, matching the Worker's `YYYY-MM`
   // UTC month bucket (`monthKey`). Rendered in the visitor's own time zone, so someone west of UTC
@@ -90,7 +90,7 @@
     catch (e) { if (e.status === 401) return signOut(); $("app").innerHTML = `<div class="card"><p class="err">${e.message}</p></div>`; return; }
     const isPro = !!(s && s.isPro);
     // The account's TWO pots, kept apart. The Worker always spends the monthly plan allowance first and
-    // debits the bought/earned balance only with the overflow (`reportRelayUsage`:
+    // debits the extra-data balance only with the overflow (`reportRelayUsage`:
     // fromBalance = max(0, bytes - allowanceRemaining)), and buckets usage per UTC month so the allowance
     // refills on its own. This page used to merge both into one "used / limit" figure, which hid that
     // order AND filed the never-expiring balance under "this month".
@@ -108,7 +108,7 @@
     // contradict it. "Used first" states the ORDER, which is what's actually being claimed.
     const badge     = `<span class="pill pro">Used first</span>`;
     const order = onExtra && extra <= 0
-      ? `You've used all your internet data. Your plan data refills on ${reset}, or add extra data to reconnect now. Same-network (Wi-Fi/LAN) connections still work, free.`
+      ? `You've used all your internet data. Your plan data refills on ${reset}, or add extra data to reconnect now. Same-network (Wi-Fi/LAN) connections still work and use no data.`
       : onExtra
         ? `This month's plan data is used up, so sessions are using your extra data now. When your plan data refills on ${reset}, Overhand goes straight back to it and leaves the rest of your extra data alone until it's needed again.`
         : extra > 0
@@ -120,9 +120,9 @@
         <div class="row"><span class="mut">Plan data ${onExtra ? '' : badge}</span><b>${gb(planUsed)} / ${gb(planLimit)} GB</b></div>
         <p class="mut sm">Included with your plan — ${wholeGB(planLimit)} GB this month. Refills ${reset}.</p>
         <div class="row"><span class="mut">Extra data ${onExtra && extra > 0 ? badge : ''}</span><b>${gb(extra)} GB</b></div>
-        <p class="mut sm">Data packs and converted tokens. ${extra > 0 ? 'Never expires.' : 'Nothing here yet.'}</p>
+        <p class="mut sm">Data added on top of your plan, such as data packs. ${extra > 0 ? 'Never expires.' : 'Nothing here yet.'}</p>
         <p class="mut sm">${order}</p>
-        <p class="mut sm">Everything over the internet counts — direct or relay, at the same rate. Same-network (Wi-Fi/LAN) connections are free, and nothing counts while no one is connected.</p>
+        <p class="mut sm">Everything over the internet counts — direct or relay, at the same rate. Same-network (Wi-Fi/LAN) connections use no data, and nothing counts while no one is connected.</p>
         <a class="btn" href="buy.html?acct=${encodeURIComponent(acct)}&email=${encodeURIComponent(email)}">Buy extra data or go Pro</a>
         ${isPro ? `<button id="portal" class="btn ghost">Manage subscription</button><div id="porterr" class="mut sm"></div>` : ``}
       </div>
