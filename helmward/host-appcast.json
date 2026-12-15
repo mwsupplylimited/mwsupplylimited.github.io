@@ -1,9 +1,9 @@
 {
   "normal": {
     "version": "1.0",
-    "build": 63,
+    "build": 64,
     "url": "https://mwsupplylimited.github.io/helmward/Overhand-Host.dmg",
-    "notes": "Much less data, in every quality setting. Data Saver now really saves data: it streams a smaller picture at a lower frame rate, so an hour of normal desktop work uses a fraction of what it did. Balanced, Sharp and High are also lighter, because this Mac no longer resends a full-screen picture every two seconds and sends almost nothing while the screen isn't changing.\n\nNothing streams when nobody is watching. When your iPhone goes to the background or the viewer window is hidden, this Mac stops sending the picture straight away and picks up again the moment you come back. A session left paused over the internet for an hour is closed for you. Sessions on the same network are never cut.\n\nSmoother on slow connections: on a weak link the picture now steps down in quality instead of stalling."
+    "notes": "Maximum quality: a Mac signed in to an Overhand Pro account can now stream at the highest bitrate at its full display resolution. The viewer's quality menu shows it when this Mac confirms Pro.\n\nMore reliable connections: clearer reasons when a connection fails, and fewer dropped registrations after a network change.\n\nAll Mac shortcuts from iPhone, iPad and another Mac, including the app switcher and media keys.\n\nThe data meter's extra-data line now reads \"Extra data you've added.\""
   },
   "beta": {
     "version": "1.0",
