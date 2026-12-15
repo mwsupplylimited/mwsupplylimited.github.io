@@ -39,13 +39,13 @@
   <a class="card" data-link="data5"><div class="ic">💾</div><div class="grow"><div class="name">5 GB extra data</div><div class="desc">Used after your plan data · never expires</div></div><div class="price">$4.99</div></a>
   <a class="card" data-link="data15"><div class="ic">💾</div><div class="grow"><div class="name">15 GB extra data</div><div class="desc">Used after your plan data · never expires</div></div><div class="price">$12.99</div></a>
   <a class="card" data-link="data50"><div class="ic">💾</div><div class="grow"><div class="name">50 GB extra data</div><div class="desc">Used after your plan data · never expires</div></div><div class="price">$39.99</div></a>
-  <p class="note">Overhand always uses your <b>plan data</b> first — the allowance included with your plan, which refills every month (Pro 16 GB, free 1 GB; subscribers on the earlier Pro plans keep 50 GB). <b>Extra data</b> is only spent once that month's plan data runs out, and it never expires — so a pack sits in reserve until you actually go over, and stays put when your plan refills.</p>
+  <p class="note">Overhand always uses your <b>plan data</b> first — the allowance included with your plan, which refills every month (Pro 16 GB, free 1 GB; subscribers on the earlier App Store Pro plans keep 50 GB). <b>Extra data</b> is only spent once that month's plan data runs out, and it never expires — so a pack sits in reserve until you actually go over, and stays put when your plan refills.</p>
 
   <div class="group-title">Overhand Pro (subscription)</div>
-  <a class="card" data-link="proMonthly"><div class="ic">⭐</div><div class="grow"><div class="name">Pro — Monthly</div><div class="desc">16 GB/mo plan data · Maximum quality on Macs signed in to your account</div></div><div class="price">$19.99/mo</div></a>
-  <a class="card" data-link="proYearly"><div class="ic">⭐</div><div class="grow"><div class="name">Pro — Yearly</div><div class="desc">16 GB/mo plan data · Maximum quality on Macs signed in to your account</div></div><div class="price">$149/yr</div></a>
+  <a class="card" data-link="proMonthly"><div class="ic">⭐</div><div class="grow"><div class="name">Pro — Monthly</div><div class="desc">Subscribe in the Overhand app on iPhone or iPad · 16 GB/mo plan data · Maximum quality on Macs signed in to your account</div></div><div class="price">$9.99/mo</div></a>
+  <a class="card" data-link="proYearly"><div class="ic">⭐</div><div class="grow"><div class="name">Pro — Yearly</div><div class="desc">Subscribe in the Overhand app on iPhone or iPad · 16 GB/mo plan data · Maximum quality on Macs signed in to your account</div></div><div class="price">$59.99/yr</div></a>
 
-  <p class="note">Everything over the internet counts — direct or relay, at the same rate. Same-network (Wi-Fi/LAN) connections use no data, and nothing counts while no one is connected. Purchases apply to the Overhand account shown above and sync to your iPhone and every Mac. <a href="privacy.html">Privacy</a></p>
+  <p class="note">Everything over the internet counts — direct or relay, at the same rate. Same-network (Wi-Fi/LAN) connections use no data, and nothing counts while no one is connected. Purchases apply to the Overhand account shown above, so they cover every Mac signed in to it. <a href="privacy.html">Privacy</a></p>
 </main>
 <script>
   // ===================== CONFIG: paste your Stripe Payment Link URLs here =====================
@@ -57,8 +57,8 @@
     data5:      "https://buy.stripe.com/test_cNicN75Xd4ZGcC82RFao800",   // metadata gb=5
     data15:     "https://buy.stripe.com/test_14A6oJ0CT3VC8lS2RFao801",   // metadata gb=15
     data50:     "https://buy.stripe.com/test_5kQbJ35Xd63K7hOak7ao802",   // metadata gb=50
-    proMonthly: "https://buy.stripe.com/test_00w9AV5XdeAgau03VJao803",   // Pro $19.99/mo
-    proYearly:  "https://buy.stripe.com/test_bJe00ladt77O7hO2RFao804",   // Pro $149/yr
+    proMonthly: "",   // greyed out: the old link charged $19.99/mo (https://buy.stripe.com/test_00w9AV5XdeAgau03VJao803). Paste a $9.99/mo link to re-enable.
+    proYearly:  "",   // greyed out: the old link charged $149/yr (https://buy.stripe.com/test_bJe00ladt77O7hO2RFao804). Paste a $59.99/yr link to re-enable.
   };
   // NOTE: these are Stripe TEST links (test_…). When you go live, re-run tools/setup_stripe.py with your
   // sk_live_ key, paste the new live URLs here, and update the Worker secrets to live values.
