@@ -7,8 +7,8 @@
   },
   "beta": {
     "version": "1.0",
-    "build": 64,
+    "build": 65,
     "url": "https://mwsupplylimited.github.io/helmward/Overhand-Host-beta.dmg",
-    "notes": "Overhand Host 1.0 (64), beta.\n\nMaximum quality: a Mac signed in to an Overhand Pro account can now stream at the highest bitrate at its full display resolution. The viewer's quality menu shows it when this Mac confirms Pro.\n\nMore reliable connections: clearer reasons when a connection fails, and fewer dropped registrations after a network change.\n\nAll Mac shortcuts from iPhone, iPad and another Mac, including the app switcher and media keys.\n\nThe data meter's extra-data line now reads \"Extra data you've added.\""
+    "notes": "Overhand Host 1.0 (65), beta.\n\nSigning out is safer: when this Mac signs out or switches accounts, devices in the old account can no longer connect to it without its password, and the Mac is removed from that account's list. The first time you open this version, the account key is replaced once. If your iPhone or iPad says \"Incorrect password\" right after updating, wait about 30 seconds for its list of Macs to refresh and tap the Mac again.\n\nControlling another Mac: Send Clipboard sends this Mac's clipboard to the Mac you're controlling, and messages about reconnecting and wrong passwords are clearer."
   }
 }
