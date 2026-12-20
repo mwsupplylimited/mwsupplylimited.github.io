@@ -7,8 +7,8 @@
   },
   "beta": {
     "version": "1.0",
-    "build": 65,
+    "build": 68,
     "url": "https://mwsupplylimited.github.io/helmward/Overhand-Host-beta.dmg",
-    "notes": "Overhand Host 1.0 (65), beta.\n\nSigning out is safer: when this Mac signs out or switches accounts, devices in the old account can no longer connect to it without its password, and the Mac is removed from that account's list. The first time you open this version, the account key is replaced once. If your iPhone or iPad says \"Incorrect password\" right after updating, wait about 30 seconds for its list of Macs to refresh and tap the Mac again.\n\nControlling another Mac: Send Clipboard sends this Mac's clipboard to the Mac you're controlling, and messages about reconnecting and wrong passwords are clearer."
+    "notes": "Overhand Host 1.0 (68), beta.\n\nSecure pairing: this Mac now has its own identity, and each iPhone, iPad or Mac that connects gets its own key. See trusted devices in Overhand Host and remove any of them. Needs a current Overhand app on the other device.\n\nFaster start: this Mac prepares screen capture before a device connects.\n\nMore reliable: fixes a freeze that could leave this Mac online but unreachable, and two cases where a busy Mac closed a connection during sign-in.\n\nRecent connections: the last 50 connection attempts, how far each got and why it ended."
   }
 }
