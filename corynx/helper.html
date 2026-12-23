@@ -35,7 +35,7 @@
 
         <div class="callout">
             <p><a class="dl" href="./CorynxSensorHelper.zip" download>Download Sensor Helper</a></p>
-            <p class="meta">Free &middot; Apple-notarized &middot; macOS 14 or later &middot; Apple silicon &middot; ~70&nbsp;KB</p>
+            <p class="meta">Version 1.4 &middot; Free &middot; Apple-notarized &middot; macOS 14 or later &middot; Apple silicon &middot; ~87&nbsp;KB</p>
         </div>
 
         <h2>Install</h2>
@@ -44,7 +44,15 @@
             <li><strong>Double-click</strong> it to launch. A dialog appears confirming <strong>&ldquo;Corynx Sensor Helper is running&rdquo;</strong> &mdash; click <strong>OK</strong> (or <strong>Open Corynx</strong>). It then runs quietly in the background with <strong>no menu-bar or Dock icon</strong>. Open Corynx and check the <strong>Sensors</strong> page &mdash; it shows when the helper is connected. To stop it later, restart your Mac or quit &ldquo;CorynxSensorHelper&rdquo; in Activity Monitor.</li>
             <li>Open <strong>Corynx</strong>. Exact CPU/GPU temperatures, live fan speeds, and live <strong>SoC power</strong> (CPU + GPU + Neural Engine watts, sub-second) now appear on the Sensors and detail screens.</li>
         </ol>
-        <p class="meta">To remove it later, just quit it from its menu-bar icon and move the app to the Trash.</p>
+        <p class="meta">To remove it later, quit &ldquo;CorynxSensorHelper&rdquo; in Activity Monitor and move the app to the Trash.</p>
+
+        <h2>Updating from an earlier version</h2>
+        <p>Version 1.4 is a security update that better protects the helper&rsquo;s open-at-login setting from being changed by web pages. We recommend it for everyone who uses the helper.</p>
+        <ol>
+            <li>Open <strong>Activity Monitor</strong>, find <strong>CorynxSensorHelper</strong> and quit it. The new version cannot start while the old one is running.</li>
+            <li>Download the new version above and replace the old app with it.</li>
+            <li>Open the new app once.</li>
+        </ol>
 
         <h2>Why a separate helper?</h2>
         <p>macOS does not allow a sandboxed Mac App Store app to read the System Management Controller (SMC), where precise component temperatures and fan RPM come from. On its own, Corynx shows the system <em>thermal-pressure level</em> (Nominal &rarr; Critical). The Sensor Helper reads the SMC locally and hands the readings to Corynx on your Mac, so you get exact &deg;C and live fan speeds.</p>
