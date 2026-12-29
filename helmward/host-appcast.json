@@ -7,8 +7,8 @@
   },
   "beta": {
     "version": "1.0",
-    "build": 68,
+    "build": 77,
     "url": "https://mwsupplylimited.github.io/helmward/Overhand-Host-beta.dmg",
-    "notes": "Overhand Host 1.0 (68), beta.\n\nSecure pairing: this Mac now has its own identity, and each iPhone, iPad or Mac that connects gets its own key. See trusted devices in Overhand Host and remove any of them. Needs a current Overhand app on the other device.\n\nFaster start: this Mac prepares screen capture before a device connects.\n\nMore reliable: fixes a freeze that could leave this Mac online but unreachable, and two cases where a busy Mac closed a connection during sign-in.\n\nRecent connections: the last 50 connection attempts, how far each got and why it ended."
+    "notes": "Overhand Host 1.0 (77), beta.\n\nMore reliable: connects on more mobile networks, shows the first picture sooner, and keeps a session going when the network changes or drops for a moment.\n\nChanged: without Overhand Pro, controlling another Mac from this Mac now goes over the internet and uses your data, also when both are at home. With Pro, it uses your own network when it can. Choose Automatic, Direct or Online above the picture. Connecting from an iPhone or iPad works as before.\n\nFiles, with Overhand Pro: send files and folders between two Macs, choose where they go, and keep working meanwhile. Both Macs need this version.\n\nCopy and paste both ways between two Macs with this version.\n\nPicture in Picture, with Overhand Pro: keep the other Mac in a small window while you do something else.\n\nNew icon, so you can tell Overhand Host from Overhand."
   }
 }
