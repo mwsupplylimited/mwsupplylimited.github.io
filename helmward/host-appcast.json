@@ -7,8 +7,8 @@
   },
   "beta": {
     "version": "1.0",
-    "build": 77,
+    "build": 78,
     "url": "https://mwsupplylimited.github.io/helmward/Overhand-Host-beta.dmg",
-    "notes": "Overhand Host 1.0 (77), beta.\n\nMore reliable: connects on more mobile networks, shows the first picture sooner, and keeps a session going when the network changes or drops for a moment.\n\nChanged: without Overhand Pro, controlling another Mac from this Mac now goes over the internet and uses your data, also when both are at home. With Pro, it uses your own network when it can. Choose Automatic, Direct or Online above the picture. Connecting from an iPhone or iPad works as before.\n\nFiles, with Overhand Pro: send files and folders between two Macs, choose where they go, and keep working meanwhile. Both Macs need this version.\n\nCopy and paste both ways between two Macs with this version.\n\nPicture in Picture, with Overhand Pro: keep the other Mac in a small window while you do something else.\n\nNew icon, so you can tell Overhand Host from Overhand."
+    "notes": "Overhand Host 1.0 (78), beta.\n\nMore reliable: connects on more mobile networks, shows the first picture sooner, and keeps a session going when the network changes or drops for a moment.\n\nChanged: without Overhand Pro, controlling another Mac from this Mac now goes over the internet and uses your data, also when both are at home. With Pro, it uses your own network when it can. Choose Automatic, Direct or Online above the picture. Connecting from an iPhone or iPad works as before.\n\nFiles, with Overhand Pro: send files and folders between two Macs, choose where they go, and keep working meanwhile. Both Macs need this version.\n\nCopy and paste both ways between two Macs with this version.\n\nPicture in Picture, with Overhand Pro: keep the other Mac in a small window while you do something else.\n\nNew icon, so you can tell Overhand Host from Overhand.\n\nNew accounts: if your email address isn't confirmed yet, Overhand Host reminds you, with a button to send the email again."
   }
 }
