@@ -1,11 +1,11 @@
 {
   "protocol": 8,
-  "build": "e5358eff1240",
-  "buildSha256": "e5358eff1240211d373e26342623097319d3b4192d7851d1aa30d3586715ae70",
-  "pkgSha256": "a93dd1c808031a7a42682230f7c7e83482224e14f63dfdae20ca2a3e5b6b4c6f",
-  "bytes": 326634,
+  "build": "174ed74921c8",
+  "buildSha256": "174ed74921c8bde57c3ad0945ede6bf5f95792ad87ad8c6e6c635d06af4496d0",
+  "pkgSha256": "4aeb781857c3dac5d14c906528ac1f233db0eb0d24e81e52831c8eeee0cd096b",
+  "bytes": 327630,
   "url": "https://mwsupplylimited.github.io/surf/connector.html",
   "pkg": "https://mwsupplylimited.github.io/surf/SurfConnector.pkg",
   "payload": "https://mwsupplylimited.github.io/surf/surf-connector",
-  "notes": "Fixes sessions started from Terminal, Claude Code or an editor that never appeared in Surf, and says why when a session cannot register"
+  "notes": "Clearer advice when a session loses Surf, waiting for a page while opening it, and better sign-in, loading and download reports."
 }
