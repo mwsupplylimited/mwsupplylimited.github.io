@@ -1,9 +1,9 @@
 {
   "normal": {
     "version": "1.0",
-    "build": 64,
+    "build": 78,
     "url": "https://mwsupplylimited.github.io/helmward/Overhand-Host.dmg",
-    "notes": "Maximum quality: a Mac signed in to an Overhand Pro account can now stream at the highest bitrate at its full display resolution. The viewer's quality menu shows it when this Mac confirms Pro.\n\nMore reliable connections: clearer reasons when a connection fails, and fewer dropped registrations after a network change.\n\nAll Mac shortcuts from iPhone, iPad and another Mac, including the app switcher and media keys.\n\nThe data meter's extra-data line now reads \"Extra data you've added.\""
+    "notes": "Overhand Host 1.0 (78).\n\nMore reliable: connects on more mobile networks, shows the first picture sooner, and keeps a session going when the network changes or drops for a moment.\n\nChanged: without Overhand Pro, controlling another Mac from this Mac now goes over the internet and uses your data, also when both are at home. With Pro, it uses your own network when it can. Choose Automatic, Direct or Online above the picture.\n\nFiles, with Overhand Pro: send files and folders between two Macs, or between this Mac and an iPhone or iPad with Overhand 1.1.3 or newer. Choose where they go, and keep working meanwhile. Two Macs both need this version.\n\nCopy and paste both ways between two Macs with this version.\n\nPicture in Picture, with Overhand Pro: keep the other Mac in a small window while you do something else.\n\nOpen at Login: Overhand Host can start again by itself when you log in after a restart.\n\nNew icon, so you can tell Overhand Host from Overhand."
   },
   "beta": {
     "version": "1.0",
